@@ -23,7 +23,7 @@ nicknames = {
 
 #loads CSV file
 def load_members():
-
+    """load members from cvs file"""
     global members
 
     try:
@@ -39,11 +39,11 @@ def load_members():
 
 #accounts for upper/lowercase differences
 def normalize_name(name):
-
+    """convert names to lowercase"""
     return name.strip().lower()
 #add in fuzzy name matching that checks whether names are similar in spelling
 def fuzzy_name_match(name1,name2):
-
+    """fuzzy name match to check if two names are similar if spelling """
     if name1 == "" or name2 == "":
         return False
 
@@ -56,7 +56,7 @@ def fuzzy_name_match(name1,name2):
 
 # Return name based on nickname dictionary
 def standardize_nickname(name):
-
+    """converting nickname to full name"""
     name = normalize_name(name)
 
     if name in nicknames:
@@ -140,7 +140,7 @@ def member_score(a, b):
 
 ##assign a confidence level
 def get_confidence(score, review_flags):
-
+    """assign confidence based on score """
     if review_flags:
         return "Review Required"
 
@@ -156,7 +156,7 @@ def get_confidence(score, review_flags):
 
 ## find potential matches
 def find_matches(minimum_score):
-
+    """compare records and identify matches"""
     global results
     results = []
 
@@ -190,7 +190,7 @@ def find_matches(minimum_score):
 
 ##displaying the matches
 def display_matches():
-
+    """display matches and their match reasons,scores, and confidence levels"""
     if len(results) == 0:
         print("No potential matches found.")
         return
@@ -206,7 +206,7 @@ def display_matches():
 
 ##Saving results
 def save_results():
-
+    """save results into csv file """
     if len(results) == 0:
         print("No results to save!")
         return
@@ -231,7 +231,7 @@ def save_results():
 
 ##Creating main menu
 def main():
-
+    """display the menu and run the selected functions"""
     while True:
 
         print("\n===== MEMBER MATCHING APPLICATION =====")
