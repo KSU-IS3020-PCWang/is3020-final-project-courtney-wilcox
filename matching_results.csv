@@ -1,0 +1,119 @@
+Member 1,Member 2,Score,Confidence,Matching Reasons,Review Flags
+100065,100066,100,High,Exact Social match; Exact DOB match; Exact last name match; First name match (including nickname variations); Exact middle name match,
+100314,100313,60,Review Required,Exact DOB match; Exact last name match; First name match (including nickname variations); Exact middle name match,Conflicting Social values
+100400,100404,50,Low,Exact DOB match; Exact last name match; Exact middle name match,
+100022,100025,100,High,Exact Social match; Exact DOB match; Exact last name match; First name match (including nickname variations); Exact middle name match,
+100294,100292,85,High,Exact Social match; Exact DOB match; First name match (including nickname variations); Exact middle name match,
+100236,100235,90,High,Exact Social match; Exact DOB match; Exact last name match; Exact middle name match,
+100238,100239,97,High,Exact Social match; Exact DOB match; Exact last name match; Similar first names; Exact middle name match,
+100802,100804,57,Review Required,Exact DOB match; Exact last name match; Similar first names; Exact middle name match,Conflicting Social values
+100191,100190,95,High,Exact Social match; Exact DOB match; Exact last name match; First name match (including nickname variations),
+100191,100187,95,High,Exact Social match; Exact DOB match; Exact last name match; First name match (including nickname variations),
+100174,100177,95,High,Exact Social match; Exact DOB match; Exact last name match; First name match (including nickname variations),
+100174,100175,98,High,Exact Social match; Exact DOB match; Exact last name match; First name match (including nickname variations); Middle name initial match,
+100241,100244,97,High,Exact Social match; Exact DOB match; Exact last name match; Similar first names; Exact middle name match,
+100793,100791,57,Review Required,Exact DOB match; Exact last name match; Similar first names; Exact middle name match,Conflicting Social values
+100806,100809,57,Review Required,Exact DOB match; Exact last name match; Similar first names; Exact middle name match,Conflicting Social values
+100143,100144,95,High,Exact Social match; Exact DOB match; Exact last name match; First name match (including nickname variations),
+100143,100141,98,High,Exact Social match; Exact DOB match; Exact last name match; First name match (including nickname variations); Middle name initial match,
+100129,100130,60,Medium,Exact DOB match; Exact last name match; First name match (including nickname variations); Exact middle name match,
+100819,100816,57,Review Required,Exact DOB match; Exact last name match; Similar first names; Exact middle name match,Conflicting Social values
+100398,100393,50,Low,Exact DOB match; Exact last name match; Exact middle name match,
+100381,100385,50,Low,Exact DOB match; Exact last name match; Exact middle name match,
+100248,100250,90,High,Exact Social match; Exact DOB match; Exact last name match; Exact middle name match,
+100315,100318,60,Review Required,Exact DOB match; Exact last name match; First name match (including nickname variations); Exact middle name match,Conflicting Social values
+100014,100015,100,High,Exact Social match; Exact DOB match; Exact last name match; First name match (including nickname variations); Exact middle name match,
+100052,100051,100,High,Exact Social match; Exact DOB match; Exact last name match; First name match (including nickname variations); Exact middle name match,
+100267,100270,85,High,Exact Social match; Exact DOB match; First name match (including nickname variations); Exact middle name match,
+100007,100004,100,High,Exact Social match; Exact DOB match; Exact last name match; First name match (including nickname variations); Exact middle name match,
+100272,100271,95,High,Exact Social match; Exact DOB match; Similar last names; First name match (including nickname variations); Exact middle name match,
+100182,100180,98,High,Exact Social match; Exact DOB match; Exact last name match; First name match (including nickname variations); Middle name initial match,
+100182,100184,95,High,Exact Social match; Exact DOB match; Exact last name match; First name match (including nickname variations),
+100232,100233,100,High,Exact Social match; Exact DOB match; Exact last name match; First name match (including nickname variations); Exact middle name match,
+100386,100392,50,Low,Exact DOB match; Exact last name match; Exact middle name match,
+100139,100140,95,High,Exact Social match; Exact DOB match; Exact last name match; First name match (including nickname variations),
+100139,100136,98,High,Exact Social match; Exact DOB match; Exact last name match; First name match (including nickname variations); Middle name initial match,
+100831,100833,57,Review Required,Exact DOB match; Exact last name match; Similar first names; Exact middle name match,Conflicting Social values
+100777,100778,57,Review Required,Exact DOB match; Exact last name match; Similar first names; Exact middle name match,Conflicting Social values
+100326,100329,60,Review Required,Exact DOB match; Exact last name match; First name match (including nickname variations); Exact middle name match,Conflicting Social values
+100796,100799,57,Review Required,Exact DOB match; Exact last name match; Similar first names; Exact middle name match,Conflicting Social values
+100049,100048,100,High,Exact Social match; Exact DOB match; Exact last name match; First name match (including nickname variations); Exact middle name match,
+100199,100196,70,Review Required,Exact Social match; Exact last name match; First name match (including nickname variations); Exact middle name match,Different DOB values
+100306,100304,60,Review Required,Exact DOB match; Exact last name match; First name match (including nickname variations); Exact middle name match,Conflicting Social values
+100009,100008,100,High,Exact Social match; Exact DOB match; Exact last name match; First name match (including nickname variations); Exact middle name match,
+100225,100227,70,Review Required,Exact Social match; Exact last name match; First name match (including nickname variations); Exact middle name match,Different DOB values
+100071,100070,100,High,Exact Social match; Exact DOB match; Exact last name match; First name match (including nickname variations); Exact middle name match,
+100030,100028,100,High,Exact Social match; Exact DOB match; Exact last name match; First name match (including nickname variations); Exact middle name match,
+100827,100828,57,Review Required,Exact DOB match; Exact last name match; Similar first names; Exact middle name match,Conflicting Social values
+100177,100175,95,High,Exact Social match; Exact DOB match; Exact last name match; First name match (including nickname variations),
+100252,100254,90,High,Exact Social match; Exact DOB match; Exact last name match; Exact middle name match,
+100378,100374,50,Low,Exact DOB match; Exact last name match; Exact middle name match,
+100219,100221,70,Review Required,Exact Social match; Exact last name match; First name match (including nickname variations); Exact middle name match,Different DOB values
+100062,100060,90,High,Exact Social match; Exact DOB match; Exact last name match; Exact middle name match,
+100212,100210,70,Review Required,Exact Social match; Exact last name match; First name match (including nickname variations); Exact middle name match,Different DOB values
+100010,100011,100,High,Exact Social match; Exact DOB match; Exact last name match; First name match (including nickname variations); Exact middle name match,
+100781,100783,57,Review Required,Exact DOB match; Exact last name match; Similar first names; Exact middle name match,Conflicting Social values
+100222,100223,70,Review Required,Exact Social match; Exact last name match; First name match (including nickname variations); Exact middle name match,Different DOB values
+100037,100039,100,High,Exact Social match; Exact DOB match; Exact last name match; First name match (including nickname variations); Exact middle name match,
+100034,100033,100,High,Exact Social match; Exact DOB match; Exact last name match; First name match (including nickname variations); Exact middle name match,
+100109,100106,60,Medium,Exact DOB match; Exact last name match; First name match (including nickname variations); Exact middle name match,
+100218,100215,70,Review Required,Exact Social match; Exact last name match; First name match (including nickname variations); Exact middle name match,Different DOB values
+100027,100026,100,High,Exact Social match; Exact DOB match; Exact last name match; First name match (including nickname variations); Exact middle name match,
+100786,100788,57,Review Required,Exact DOB match; Exact last name match; Similar first names; Exact middle name match,Conflicting Social values
+100088,100090,100,High,Exact Social match; Exact DOB match; Exact last name match; First name match (including nickname variations); Exact middle name match,
+100042,100045,100,High,Exact Social match; Exact DOB match; Exact last name match; First name match (including nickname variations); Exact middle name match,
+100299,100301,60,Review Required,Exact DOB match; Exact last name match; First name match (including nickname variations); Exact middle name match,Conflicting Social values
+100155,100152,95,High,Exact Social match; Exact DOB match; Exact last name match; First name match (including nickname variations),
+100155,100150,95,High,Exact Social match; Exact DOB match; Exact last name match; First name match (including nickname variations),
+100140,100136,95,High,Exact Social match; Exact DOB match; Exact last name match; First name match (including nickname variations),
+100068,100067,100,High,Exact Social match; Exact DOB match; Exact last name match; First name match (including nickname variations); Exact middle name match,
+100091,100094,60,Medium,Exact DOB match; Exact last name match; First name match (including nickname variations); Exact middle name match,
+100821,100824,57,Review Required,Exact DOB match; Exact last name match; Similar first names; Exact middle name match,Conflicting Social values
+100323,100321,60,Review Required,Exact DOB match; Exact last name match; First name match (including nickname variations); Exact middle name match,Conflicting Social values
+100114,100117,60,Medium,Exact DOB match; Exact last name match; First name match (including nickname variations); Exact middle name match,
+100144,100141,95,High,Exact Social match; Exact DOB match; Exact last name match; First name match (including nickname variations),
+100111,100113,60,Medium,Exact DOB match; Exact last name match; First name match (including nickname variations); Exact middle name match,
+100000,100002,100,High,Exact Social match; Exact DOB match; Exact last name match; First name match (including nickname variations); Exact middle name match,
+100055,100057,100,High,Exact Social match; Exact DOB match; Exact last name match; First name match (including nickname variations); Exact middle name match,
+100103,100100,60,Medium,Exact DOB match; Exact last name match; First name match (including nickname variations); Exact middle name match,
+100148,100147,98,High,Exact Social match; Exact DOB match; Exact last name match; First name match (including nickname variations); Middle name initial match,
+100148,100149,95,High,Exact Social match; Exact DOB match; Exact last name match; First name match (including nickname variations),
+100288,100289,85,High,Exact Social match; Exact DOB match; First name match (including nickname variations); Exact middle name match,
+100257,100259,90,High,Exact Social match; Exact DOB match; Exact last name match; Exact middle name match,
+100169,100164,95,High,Exact Social match; Exact DOB match; Exact last name match; First name match (including nickname variations),
+100169,100167,95,High,Exact Social match; Exact DOB match; Exact last name match; First name match (including nickname variations),
+100074,100077,100,High,Exact Social match; Exact DOB match; Exact last name match; First name match (including nickname variations); Exact middle name match,
+100208,100206,70,Review Required,Exact Social match; Exact last name match; First name match (including nickname variations); Exact middle name match,Different DOB values
+100264,100262,85,High,Exact Social match; Exact DOB match; First name match (including nickname variations); Exact middle name match,
+100276,100275,85,High,Exact Social match; Exact DOB match; First name match (including nickname variations); Exact middle name match,
+100180,100184,95,High,Exact Social match; Exact DOB match; Exact last name match; First name match (including nickname variations),
+100164,100167,98,High,Exact Social match; Exact DOB match; Exact last name match; First name match (including nickname variations); Middle name initial match,
+100163,100160,95,High,Exact Social match; Exact DOB match; Exact last name match; First name match (including nickname variations),
+100163,100157,95,High,Exact Social match; Exact DOB match; Exact last name match; First name match (including nickname variations),
+100147,100149,95,High,Exact Social match; Exact DOB match; Exact last name match; First name match (including nickname variations),
+100414,100409,50,Low,Exact DOB match; Exact last name match; Exact middle name match,
+100152,100150,98,High,Exact Social match; Exact DOB match; Exact last name match; First name match (including nickname variations); Middle name initial match,
+100123,100126,60,Medium,Exact DOB match; Exact last name match; First name match (including nickname variations); Exact middle name match,
+100287,100284,95,High,Exact Social match; Exact DOB match; Similar last names; First name match (including nickname variations); Exact middle name match,
+100228,100231,70,Review Required,Exact Social match; Exact last name match; First name match (including nickname variations); Exact middle name match,Different DOB values
+100202,100204,70,Review Required,Exact Social match; Exact last name match; First name match (including nickname variations); Exact middle name match,Different DOB values
+100190,100187,98,High,Exact Social match; Exact DOB match; Exact last name match; First name match (including nickname variations); Middle name initial match,
+100309,100312,60,Review Required,Exact DOB match; Exact last name match; First name match (including nickname variations); Exact middle name match,Conflicting Social values
+100135,100133,60,Medium,Exact DOB match; Exact last name match; First name match (including nickname variations); Exact middle name match,
+100098,100097,60,Medium,Exact DOB match; Exact last name match; First name match (including nickname variations); Exact middle name match,
+100298,100297,60,Review Required,Exact DOB match; Exact last name match; First name match (including nickname variations); Exact middle name match,Conflicting Social values
+100080,100083,100,High,Exact Social match; Exact DOB match; Exact last name match; First name match (including nickname variations); Exact middle name match,
+100245,100246,90,High,Exact Social match; Exact DOB match; Exact last name match; Exact middle name match,
+100278,100281,95,High,Exact Social match; Exact DOB match; Similar last names; First name match (including nickname variations); Exact middle name match,
+100408,100405,50,Low,Exact DOB match; Exact last name match; Exact middle name match,
+100170,100171,98,High,Exact Social match; Exact DOB match; Exact last name match; First name match (including nickname variations); Middle name initial match,
+100170,100173,95,High,Exact Social match; Exact DOB match; Exact last name match; First name match (including nickname variations),
+100367,100371,50,Low,Exact DOB match; Exact last name match; Exact middle name match,
+100171,100173,95,High,Exact Social match; Exact DOB match; Exact last name match; First name match (including nickname variations),
+100194,100192,70,Review Required,Exact Social match; Exact last name match; First name match (including nickname variations); Exact middle name match,Different DOB values
+100021,100020,100,High,Exact Social match; Exact DOB match; Exact last name match; First name match (including nickname variations); Exact middle name match,
+100120,100119,60,Medium,Exact DOB match; Exact last name match; First name match (including nickname variations); Exact middle name match,
+100811,100813,57,Review Required,Exact DOB match; Exact last name match; Similar first names; Exact middle name match,Conflicting Social values
+100019,100018,100,High,Exact Social match; Exact DOB match; Exact last name match; First name match (including nickname variations); Exact middle name match,
+100160,100157,98,High,Exact Social match; Exact DOB match; Exact last name match; First name match (including nickname variations); Middle name initial match,
+100087,100084,90,High,Exact Social match; Exact DOB match; Exact last name match; Exact middle name match,
