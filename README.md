@@ -14,11 +14,9 @@ Explain the required Python version, required files, and the exact steps for sta
 
 ## Major Features
 
-List the major user-facing features implemented in the final application.
+
 
 ## Python Concepts Used
-
-Explain how the application uses functions, collections, conditionals, loops, file persistence, and exception handling.
 
 ## Data Files
 
